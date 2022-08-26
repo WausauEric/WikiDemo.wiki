@@ -21,7 +21,7 @@ Aenean augue ex, tincidunt nec orci in, faucibus viverra enim. Aliquam molestie 
 Vestibulum vestibulum bibendum risus. Donec auctor scelerisque est quis imperdiet. Quisque at eros eu nulla euismod ultrices. Vestibulum quam dui, tristique in turpis ultrices, bibendum efficitur diam. Curabitur interdum convallis elit, et tincidunt massa aliquet vel. Phasellus mattis finibus fermentum. Aenean cursus neque imperdiet luctus efficitur. Etiam tincidunt vulputate imperdiet.
 
 $$
-q_z = 0.00256 K_z K_zt K_d V^2
+q_z = 0.00256 K_z K_{zt} K_d V^2
 $$
 
 Nulla ac commodo nibh, non consequat eros. Aliquam mi elit, suscipit ut magna quis, dapibus luctus lectus. Praesent in tincidunt felis, quis pulvinar odio. Morbi sollicitudin interdum ipsum ac dignissim. Curabitur libero justo, faucibus sit amet porttitor sed, vestibulum vitae ex. Cras in odio nec tortor finibus dictum ac et lorem. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed volutpat, dui nec efficitur ultrices, elit eros facilisis augue, sit amet efficitur ex lacus vitae massa. Praesent ut nulla auctor, molestie tortor vitae, placerat turpis. Nulla congue nibh sed sem aliquam, mollis tincidunt enim rhoncus. Nam efficitur ultrices dui a elementum. Donec pellentesque nulla ut orci rhoncus, vel maximus nunc placerat. Pellentesque tempor nulla lorem, ac fringilla est feugiat vitae. Ut consequat sapien magna.
